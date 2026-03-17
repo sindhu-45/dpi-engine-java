@@ -1,0 +1,7 @@
+google
+example
+httpbin
+instagram
+netflix
+github
+zoom
